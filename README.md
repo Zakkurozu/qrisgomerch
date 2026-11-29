@@ -6,9 +6,11 @@
 
 Library Go dan CLI untuk mengakses data GoPay Merchant, mulai dari autentikasi OTP, pengelolaan sesi, hingga pembacaan QRIS dan riwayat transaksi.
 
-Dibangun sebagai library mandiri yang dapat diintegrasikan langsung ke aplikasi Go tanpa Python, HTTP bridge, atau database khusus. CLI tersedia untuk penggunaan melalui terminal.
+Dibangun sebagai library Go mandiri yang dapat diintegrasikan langsung ke aplikasi Anda, dengan dukungan CLI untuk penggunaan melalui terminal.
 
-> **Catatan:** qrisgomerch merupakan project independen dan tidak berafiliasi dengan GoPay, GoBiz, atau GoTo. Library ini menggunakan API tidak resmi yang dapat berubah sewaktu-waktu. Gunakan hanya untuk akun dan data yang Anda berwenang akses, sesuai ketentuan penyedia layanan.
+> **Catatan:** qrisgomerch merupakan proyek independen dan tidak berafiliasi dengan GoPay, GoBiz, maupun GoTo. Library ini menggunakan API tidak resmi yang dapat berubah atau berhenti berfungsi sewaktu-waktu tanpa pemberitahuan.
+> Penggunaan library ini sepenuhnya menjadi tanggung jawab pengguna. Pengembang dan kontributor tidak bertanggung jawab atas pembatasan akses, pemblokiran akun, kehilangan data, kerugian finansial, maupun konsekuensi lainnya yang timbul akibat penggunaan library ini.
+> Gunakan secara bijak dan bertanggung jawab. Use at your own risk.
 
 ## Fitur
 
