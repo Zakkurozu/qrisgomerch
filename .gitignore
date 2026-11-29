@@ -1,0 +1,14 @@
+bin/
+.gopay-session*.json
+*.session.json
+*.local.json
+*.qmid-bridge.lock
+.qmid-*.tmp
+.env
+*.log
+coverage.out
+
+# Local environment variants
+.env.*
+!.env.example
+.DS_Store
